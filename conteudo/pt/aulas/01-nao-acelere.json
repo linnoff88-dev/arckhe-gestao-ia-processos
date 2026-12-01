@@ -152,7 +152,7 @@
       "tipo": "pratica",
       "titulo": "Prática",
       "sub": "A folha da Horizonte para treinar o olho; a do seu processo para valer.",
-      "fonte": "Peças do laboratório: <a href=\"https://inematds.github.io/prof2030-lab/pecas/agente-whatsapp/\">agente de WhatsApp</a> e <a href=\"https://inematds.github.io/prof2030-lab/pecas/app-pedidos/\">app de pedidos</a> (empresa fictícia de estudo).",
+      "fonte": "Peças do laboratório: <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-lab/pecas/agente-whatsapp/\">agente de WhatsApp</a> e <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-lab/pecas/app-pedidos/\">app de pedidos</a> (empresa fictícia de estudo).",
       "exercicios": [
         {
           "id": "e1",
@@ -254,12 +254,12 @@
         },
         {
           "t": "Arquiteto de Trabalho com IA: redesenhar quem faz o quê",
-          "href": "https://inematds.github.io/pffia/",
+          "href": "https://linnoff88-dev.github.io/arckhe-pffia/",
           "icone": "camadas"
         },
         {
           "t": "Laboratório Horizonte: as peças da empresa (empresa fictícia de estudo)",
-          "href": "https://inematds.github.io/prof2030-lab/",
+          "href": "https://linnoff88-dev.github.io/arckhe-prof2030-lab/",
           "icone": "pasta"
         }
       ]

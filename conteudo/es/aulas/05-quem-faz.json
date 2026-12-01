@@ -163,7 +163,7 @@
       "tipo": "pratica",
       "titulo": "Práctica",
       "sub": "El cuadro de la versión 2.0 de Horizonte; después el de tu proceso.",
-      "fonte": "Pieza del laboratorio: <a href=\"https://inematds.github.io/prof2030-lab/inventario.html\">inventario de TI</a>, con los sistemas de Horizonte (empresa ficticia de estudio).",
+      "fonte": "Pieza del laboratorio: <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-lab/inventario.html\">inventario de TI</a>, con los sistemas de Horizonte (empresa ficticia de estudio).",
       "exercicios": [
         {
           "id": "e1",
@@ -271,17 +271,17 @@
       "links": [
         {
           "t": "Copilot + Agentes para Empresas: cuando el sistema no tiene puerta",
-          "href": "https://inematds.github.io/copilot-agentic/",
+          "href": "https://linnoff88-dev.github.io/arckhe-copilot-agentic/",
           "icone": "camadas"
         },
         {
           "t": "Arquitecto de Trabajo con IA: regla o juicio",
-          "href": "https://inematds.github.io/pffia/",
+          "href": "https://linnoff88-dev.github.io/arckhe-pffia/",
           "icone": "portao"
         },
         {
           "t": "Agentes: contratar, delegar y supervisar (G3)",
-          "href": "https://inematds.github.io/gestao-ia-agentes-v72/",
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-agentes-v72/",
           "icone": "robo"
         }
       ]

@@ -152,7 +152,7 @@
       "tipo": "pratica",
       "titulo": "Practice",
       "sub": "The Horizonte sheet to train your eye; the one for your own process for real.",
-      "fonte": "Lab pieces: <a href=\"https://inematds.github.io/prof2030-lab/pecas/agente-whatsapp/\">WhatsApp agent</a> and <a href=\"https://inematds.github.io/prof2030-lab/pecas/app-pedidos/\">orders app</a> (fictional study company).",
+      "fonte": "Lab pieces: <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-lab/pecas/agente-whatsapp/\">WhatsApp agent</a> and <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-lab/pecas/app-pedidos/\">orders app</a> (fictional study company).",
       "exercicios": [
         {
           "id": "e1",
@@ -254,12 +254,12 @@
         },
         {
           "t": "AI Work Architect: redesigning who does what",
-          "href": "https://inematds.github.io/pffia/",
+          "href": "https://linnoff88-dev.github.io/arckhe-pffia/",
           "icone": "camadas"
         },
         {
           "t": "Horizonte Lab: the company's pieces (fictional study company)",
-          "href": "https://inematds.github.io/prof2030-lab/",
+          "href": "https://linnoff88-dev.github.io/arckhe-prof2030-lab/",
           "icone": "pasta"
         }
       ]

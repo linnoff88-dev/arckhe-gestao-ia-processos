@@ -163,7 +163,7 @@
       "tipo": "pratica",
       "titulo": "Practice",
       "sub": "The Horizonte chart for version 2.0; then the one for your process.",
-      "fonte": "Lab piece: <a href=\"https://inematds.github.io/prof2030-lab/inventario.html\">IT inventory</a>, with Horizonte's systems (fictional study company).",
+      "fonte": "Lab piece: <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-lab/inventario.html\">IT inventory</a>, with Horizonte's systems (fictional study company).",
       "exercicios": [
         {
           "id": "e1",
@@ -271,17 +271,17 @@
       "links": [
         {
           "t": "Copilot + Agents for Businesses: when the system has no door",
-          "href": "https://inematds.github.io/copilot-agentic/",
+          "href": "https://linnoff88-dev.github.io/arckhe-copilot-agentic/",
           "icone": "camadas"
         },
         {
           "t": "AI Work Architect: rule or judgment",
-          "href": "https://inematds.github.io/pffia/",
+          "href": "https://linnoff88-dev.github.io/arckhe-pffia/",
           "icone": "portao"
         },
         {
           "t": "Agents: hire, delegate, and supervise (G3)",
-          "href": "https://inematds.github.io/gestao-ia-agentes-v72/",
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-agentes-v72/",
           "icone": "robo"
         }
       ]
