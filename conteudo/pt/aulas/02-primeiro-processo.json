@@ -65,7 +65,7 @@
           "detalhe": "Os outros não somem: ficam numa fila, com o motivo de não serem agora e o que precisaria mudar para subirem. É o que impede que cada área comece um projeto de IA pelo seu lado."
         }
       ],
-      "legenda": "Critérios do módulo 1 do método Gestoria (INEMA) e do Arquiteto de Trabalho com IA."
+      "legenda": "Critérios do módulo 1 do método Gestoria (ARCKHÉ) e do Arquiteto de Trabalho com IA."
     },
     {
       "tipo": "passos",
@@ -263,7 +263,7 @@
         },
         {
           "t": "Área Gestão de IA: as 8 competências",
-          "href": "https://eventos.inema.pro/gestao-ia/",
+          "href": "https://linnoff88-dev.github.io/arckhe-ai/",
           "icone": "camadas"
         }
       ]

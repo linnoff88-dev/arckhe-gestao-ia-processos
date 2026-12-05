@@ -66,7 +66,7 @@
           "detalhe": "A system with no service door: screen automation, which repeats a recorded sequence, works if the screen doesn't change. Computer Use, where the agent looks at the screen and decides where to click, comes last: more flexible, less predictable, more expensive per run, and with a person confirming before anything is saved."
         }
       ],
-      "legenda": "Order of choices for getting into a system: service door or connector, flow with a connector, screen automation, Computer Use (Copilot + Agents for Business, INEMA). Each step down is more fragile and more expensive to maintain.",
+      "legenda": "Order of choices for getting into a system: service door or connector, flow with a connector, screen automation, Computer Use (Copilot + Agents for Business, ARCKHÉ). Each step down is more fragile and more expensive to maintain.",
       "dica": "The manager decides the executor and the reason. Building the integration is up to IT or the vendor."
     },
     {

@@ -65,7 +65,7 @@
           "detalhe": "A target with a value and a deadline. And a guardrail: what can't get worse while you chase the target (invoice errors, discounts outside policy, complaints). Improving one number by wrecking another is not improvement."
         }
       ],
-      "legenda": "Indicator rules from the Gestoria method (INEMA): always period, population, denominator, and source; test, pilot, and production kept separate."
+      "legenda": "Indicator rules from the Gestoria method (ARCKHÉ): always period, population, denominator, and source; test, pilot, and production kept separate."
     },
     {
       "tipo": "passos",
@@ -284,7 +284,7 @@
         },
         {
           "t": "AI Management Area: what the manager measures",
-          "href": "https://eventos.inema.pro/gestao-ia/",
+          "href": "https://linnoff88-dev.github.io/arckhe-ai/",
           "icone": "camadas"
         }
       ]

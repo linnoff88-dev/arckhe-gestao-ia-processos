@@ -65,7 +65,7 @@
           "detalhe": "The others don't disappear: they sit in a queue, with the reason they aren't now and what would need to change for them to move up. This is what stops each area from starting an AI project on its own."
         }
       ],
-      "legenda": "Criteria from module 1 of the Gestoria method (INEMA) and from the AI Work Architect."
+      "legenda": "Criteria from module 1 of the Gestoria method (ARCKHÉ) and from the AI Work Architect."
     },
     {
       "tipo": "passos",
@@ -263,7 +263,7 @@
         },
         {
           "t": "AI Management Area: the 8 competencies",
-          "href": "https://eventos.inema.pro/gestao-ia/",
+          "href": "https://linnoff88-dev.github.io/arckhe-ai/",
           "icone": "camadas"
         }
       ]

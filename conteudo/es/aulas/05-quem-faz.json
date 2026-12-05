@@ -66,7 +66,7 @@
           "detalhe": "Sistema sin puerta: la automatización de pantalla, que repite una secuencia grabada, sirve si la pantalla no cambia. Computer Use, en el que el agente mira la pantalla y decide dónde hacer clic, queda al final: más flexible, menos predecible, más caro por ejecución, y con una persona que confirma antes de guardar."
         }
       ],
-      "legenda": "Orden de las opciones para entrar en un sistema: puerta de servicio o conector, flujo con conector, automatización de pantalla, Computer Use (Copilot + Agentes para Empresas, INEMA). Cada nivel hacia abajo es más frágil y más caro de mantener.",
+      "legenda": "Orden de las opciones para entrar en un sistema: puerta de servicio o conector, flujo con conector, automatización de pantalla, Computer Use (Copilot + Agentes para Empresas, ARCKHÉ). Cada nivel hacia abajo es más frágil y más caro de mantener.",
       "dica": "El gestor decide el ejecutor y el motivo. Construir la integración es tarea de TI o del proveedor."
     },
     {

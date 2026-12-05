@@ -65,7 +65,7 @@
           "detalhe": "Meta com valor e prazo. E um guarda-corpo: o que não pode piorar enquanto você persegue a meta (erro na nota, desconto fora da política, reclamação). Melhorar um número estragando outro não é melhoria."
         }
       ],
-      "legenda": "Regras de indicador do método Gestoria (INEMA): sempre período, população, denominador e origem; teste, piloto e produção separados."
+      "legenda": "Regras de indicador do método Gestoria (ARCKHÉ): sempre período, população, denominador e origem; teste, piloto e produção separados."
     },
     {
       "tipo": "passos",
@@ -284,7 +284,7 @@
         },
         {
           "t": "Área Gestão de IA: o que o gestor mede",
-          "href": "https://eventos.inema.pro/gestao-ia/",
+          "href": "https://linnoff88-dev.github.io/arckhe-ai/",
           "icone": "camadas"
         }
       ]
