@@ -69,7 +69,7 @@ Mediana: 21 min de gente; 30 h até a nota. Volume: 168 pedidos fechados na sema
 | 7 | `versao` | Processo com versão | registrar a mudança v1 → v2 com motivo, evidência, aprovador e o jeito de voltar, como se faz com software | ciclo v1 em uso → proposta → teste → decisão → v2 ou reversão (volta) | e1 registro v1.0 → v2.0 da Horizonte; e2 o seu registro | LOOP-R |
 | 8 | `canvas` | Projeto: o processo redesenhado + O que mudou | entregar o canvas atual × futuro do seu processo, com recorte do piloto, e aprová-lo pela rubrica | canvas = 5 blocos + rubrica → aprovado ou volta (rubrica com blocos que o G5 reaproveita: itens 1 e 2 do §2 do currículo — processo com dono, entrada, conclusão e linha de base; etapas cortadas com motivo) | e1 canvas da Horizonte aprovado (≥75 + 5 obrigatórios); e2 canvas do seu processo; e3 plano datado | "O que mudou" (out/2026), `mapa` (4 degraus) + `gerador` |
 
-Rodapé da aula 8: seção `texto` "Certificação": "Certificação ARCKHÉ de qualificação 'Gestor de IA', em breve no cert.arckhé.pro. Não é certificação profissional regulada."
+Rodapé da aula 8: seção `texto` "Certificação": "Certificação ARCKHÉ de qualificação 'Gestor de IA', em breve no cert.ARCKHÉ.pro. Não é certificação profissional regulada."
 
 ## A simconversa da aula 4 — "o Carlos quer a Hora no faturamento"
 
